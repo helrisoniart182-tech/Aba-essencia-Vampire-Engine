@@ -1,0 +1,27 @@
+
+export const domainPoses: string[] = [
+  'De Costas (Vista Traseira)',
+  'Sentado em Trono',
+  'Braços Abertos',
+  'Olhando para Cima',
+  'Posição de Ataque',
+  'Agachado Sombrio',
+  'Levitando',
+  'Braços Cruzados (Autoridade)',
+  'Caminhada Lenta',
+  'Deitado em Superfície Plana',
+  'Ajoelhado (Submissão/Prece)',
+  'Gesto de Invocação',
+  'Segurando Objeto Imaginário',
+  'Mãos no Rosto (Desespero)',
+  'Salto Acrobático',
+  'Sentado no Chão (Fetal)',
+  'Spread Eagle (Exposição)',
+  'Glúteos Elevados (Rosto Baixo)',
+  'Curvada para Frente',
+  'Pernas Atrás da Cabeça',
+  'Agachamento Profundo',
+  'Pose de Ponte (Arco)',
+  'Dedos nos Lábios Genitais',
+  'Abrindo as Nádegas por Trás'
+];

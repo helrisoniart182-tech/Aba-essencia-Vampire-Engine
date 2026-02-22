@@ -1,0 +1,7 @@
+{
+  "name": "Vampire Engine - Protocolo de Linhagem (+18)",
+  "description": "Estação avançada de reengenharia visual (+18). Transfira rostos, expanda cenários e manipule o domínio visual com precisão forense. Suporta manifestação de alta fidelidade (2K) via Chave Pro (ai.google.dev/gemini-api/docs/billing).",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
